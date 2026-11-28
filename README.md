@@ -166,6 +166,7 @@ Download at <https://jeremycouturier.com/img/Couturier_etal_2026.pdf>
 - Jérémy Couturier, University of Geneva, <https://jeremycouturier.com>
 
 NcorpiON was entirely written in C by a human, from early 2023 to early 2025
+
 NcorpiON is open source and you are encouraged to contribute to it 
 
 
